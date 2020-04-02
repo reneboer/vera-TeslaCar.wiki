@@ -6,6 +6,10 @@ This plugin does not collect statistics. You can use what ever Vera/openLuup dat
 
 On openLuup you can also install the ImperiHome cgi for full integration. See https://github.com/reneboer/openLuup-ImperiHome.
 
+To minimize vampire-loss (battery charge loss when parked), this plugin is limiting its polling so the car can go into sleep mode when parked. Only when needed the car is woken to accept commands. This means that the status shown in the plugin, is the last known status when the car was awake and thus can be different. By checking the car awake status every 60 seconds, and poll for updates when the car wakes up for any reason this is limited. When your car is charging it does not go to sleep. More details on the polling settings are explained on the [settings](https://github.com/reneboer/vera-TeslaCar/wiki/Settings) page.
+
+To start using this plugin, start with reading the [installation](https://github.com/reneboer/vera-TeslaCar/wiki/Installation) page.
+
 * [Installation](https://github.com/reneboer/vera-TeslaCar/wiki/Installation)
 * [Settings](https://github.com/reneboer/vera-TeslaCar/wiki/Settings)
 * [Child Devices](https://github.com/reneboer/vera-TeslaCar/wiki/Child-Devices)
