@@ -1,17 +1,17 @@
 This describes the important variables that reflect the car status, their values and what they mean.
 
-###Car information
+### Car information
 * CarType - Holds the Tesla model; models, models2, modelx, model3 
 * CarName - Holds the name you gave to the car
 * VIN - Holds the car VIN. If you have more cars on one Tesla Account, you can put the VIN of the car to control in here.
 * Mileage - Reported milage.
-###Configuration variables
+### Configuration variables
 * CarHasRearSeatHeaters - 0 = no rear seat heaters, 1 = rear seat heaters
 * CarHasSunRoof - 0 = no sunroof, 1 = sun roof(s) installed
 * CarHasMotorizedChargePort - 0 = cannot open/close charge port via app, 1 = can control charge port
 * CarCanActuateTrunks - 0 = cannot open/close trunk or frunk, 1 = can open/close trunk/frunk
 * CarCanActuateWindows - 0 = cannot open/close windows, 1 = can open/close windows
-###Status variables
+### Status variables
 * CarIsAwake - 0 = car is asleep no status updates, 1 = car is awake. This is the only variable updated each 60 seconds.
 * LastCarMessageTimestamp - EPOC time of last time car was polled
 * LocationHome - 0 = car not at home (Vera) location, 1 = at home location
@@ -53,13 +53,13 @@ This describes the important variables that reflect the car status, their values
 * ChargeRate - number of km/hr added per charge minute
 * ChargeLimitSOC - The percentage charging will stop at. Normally 90%
 * StandardChargeLimit - in percent as reported by car. Normally 90%
-###Climate related variables
+### Climate related variables
 * OutsideTemp - Measured temperature outside
 * InsideTemp - Measured temperature outside
 * MinInsideTemp - Minimum climate temperature that can be set. Default is 15C
 * MaxInsideTemp - Maximum climate temperature that can be set. Default is 28C
 * ClimateTargetTemp - The target temperature set for climate control
-###Other variables categories
+### Other variables categories
 * LastLogin - EPOC time of last login. Would match with last luup reload as security tokes are used in between.
 * Latitude - reported latitude
 * Longitude - reported longitude
