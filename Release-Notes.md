@@ -1,4 +1,4 @@
-### V1.12 Changes (2020-04-01)
+### V1.12 Changes (2020-04-02)
 * Fix for new installs failing due to missing LogLevel variable.
 * Fixed handling of Trunk/Frunk status. Open is not 1, but not equal 0.
 ### V1.11 Changes (2020-03-30)
