@@ -12,7 +12,7 @@ Most setting have to do with the polling. This because we want to let the Tesla 
 * Poll Interval; Active, When car is unlocked, climate control is on, or during a software update.
 * Poll Interval; Moving, when the car is moving.
 * Standard Charge Limit, the percent to charge the battery to for normal charge settings. The values are as is because Tesla does not allow below 50% and does not recommend over 90%.
-* Log Level. Standard level for normal use. Only use higher level if there are problems wiht the plugin.
+* Log Level. Standard level for normal use. Only use higher level if there are problems with the plugin.
 
 ### Control Tab
 ![control](https://raw.githubusercontent.com/reneboer/wikiImages/master/TSC_control.png)
