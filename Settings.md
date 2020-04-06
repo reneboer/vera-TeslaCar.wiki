@@ -1,6 +1,7 @@
-After installation you must complete the settings, most important your Tesla account details. After both are populated the plugin will try to connect. If that succeeds the message "Check UID/PWD in settings" should disappear (not on Vera firmware order than 7.0.30, then a luup reload is needed to clear messages).
+After installation you must complete the settings, most important your Tesla account details in the Settings Tab.
 
 ### Settings Tab
+Start by entering your Tesla account email and password, once both are populated the plugin will try to connect. If that succeeds the message "Check UID/PWD in settings" should disappear (not on Vera firmware order than 7.0.30, then a luup reload is needed to clear messages).
 ![settings](https://raw.githubusercontent.com/reneboer/wikiImages/master/TSC_settings.png)
 
 Most setting have to do with the polling. This because we want to let the Tesla go in to sleep status as much as possible to minimize the vampire battery loss. For all polling except the Daily poll, the car will not be polled if asleep, only when awake. 
@@ -15,7 +16,9 @@ Most setting have to do with the polling. This because we want to let the Tesla 
 * Log Level. Standard level for normal use. Only use higher level if there are problems with the plugin.
 
 ### Control Tab
+The Control Tab is typically used to start and stop charging or climate control. The Refresh button will wake up the car and poll it for the current status. If Auto Software is set to Yes, the plugin will check for new software being available and automatically start the update process (the may move to the Settings Tab in a future release).
 ![control](https://raw.githubusercontent.com/reneboer/wikiImages/master/TSC_control.png)
 
 ### Status Tab
+Once all settings are correct and your car got polled successful the status will be populated as shown here. 
 ![status](https://raw.githubusercontent.com/reneboer/wikiImages/master/TSC_status.png)
