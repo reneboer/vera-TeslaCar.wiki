@@ -21,6 +21,8 @@ You can use the following luup.call_action commands in scenes LUUP code or your 
 * setMaximumChargeLimit; Use only when 100% charge is required or battery life can be limited.
 * startClimate
 * stopClimate
+* startSentryMode
+* stopSentryMode
 * setTemperature; Parameter newTargetValue. Sets climate control temperature. Sets same value for driver and passenger.
 * updateSoftware; update car sofware is ready to install.
 * setAutoSoftwareInstall; Paramater newTargetValue (0/1/). When 1 new car software will auto install when available.
