@@ -23,6 +23,7 @@ This describes the important variables that reflect the car status, their values
 * ChargePortLatched -  0 = no, 1 = yes
 * ChargePortDoorOpen -  0 = closed, 1 = open
 * ChargeStatus - 0 = not charging, 1 = charging
+* SentryMode - 0 = inactive, 1 = active
 * ClimateStatus - 0 = not climatizing, 1 = climatizing on
 * LockedStatus - 0 = unlocked, 1 = locked
 * DoorsMessage - Closed = all doors are closed, else message with doors that are opened
