@@ -10,7 +10,7 @@ Most setting have to do with the polling. This because we want to let the Tesla 
 * Poll Interval; Idle, the number of minutes to poll when car is considered idle or parked with everything closed. This cannot be quicker than 15 minutes or else the car would stay awake.
 * Poll Interval; Charging > 1 hr, the interval if charging and renaming charge time is more than on hour.
 * Poll Interval; Charging < 1 hr, the interval if charging and renaming charge time is less than on hour. Note that the car will stay awake when charging.
-* Poll Interval; Active, When car is unlocked, climate control is on, or during a software update.
+* Poll Interval; Active, When car is unlocked, climate control is on, sentry mode is active, or during a software update.
 * Poll Interval; Moving, when the car is moving.
 * Standard Charge Limit, the percent to charge the battery to for normal charge settings. The values are as is because Tesla does not allow below 50% and does not recommend over 90%.
 * Log Level. Standard level for normal use. Only use higher level if there are problems with the plugin.
