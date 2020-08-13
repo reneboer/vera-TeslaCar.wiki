@@ -1,3 +1,11 @@
+### V1.15 Changes (2020-08-13)
+* Added Sentry Mode start/stop actions and child device.
+### V1.14 Changes (2020-08-13)
+* Fix for mileage vs km display.
+### V1.13 Changes (2020-08-13)
+* Fix for auto software install.
+* Units correction for ChargeRate if not mi/hr
+* Added HTTP return code 400 to the list of retry reason codes.
 ### V1.12 Changes (2020-04-02)
 * Fix for new installs failing due to missing LogLevel variable.
 * Fixed handling of Trunk/Frunk status. Open is not 1, but not equal 0.
