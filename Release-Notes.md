@@ -1,3 +1,9 @@
+### V2.0 Changes (2021-02-14)
+* Support for new OAuth2 based authentication. Previous versions will not be able to get new tokens to connect.
+* Tokens are saved between restarts.
+* Set ForcedLogon to 1 to force a UID/PWD logon on next luup reload. (will be extended later)
+### V1.16 Changes (2020-10-01)
+* Added icon to show communication is busy.
 ### V1.15 Changes (2020-08-13)
 * Added Sentry Mode start/stop actions and child device.
 ### V1.14 Changes (2020-08-13)
