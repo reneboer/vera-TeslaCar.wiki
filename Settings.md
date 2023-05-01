@@ -1,7 +1,14 @@
 After installation you must complete the settings, most important your Tesla account details in the Settings Tab.
 
 ### Settings Tab
-Start by entering your Tesla account email and password, once both are populated the plugin will try to connect. If that succeeds the message "Check UID/PWD in settings" should disappear (not on Vera firmware order than 7.0.30, then a luup reload is needed to clear messages).
+With V3.0 the plugin requires an initial Refresh Token rather than the Tesla email and password. There are several options to obtain the Initial Token
+* from https://tesla-info.com/tesla-token.php (tested by nyself)
+* Or from App for IOs https://apps.apple.com/us/app/auth-app-for-tesla/id1552058613
+* Or Andriod App https://play.google.com/store/apps/details?id=net.leveugle.teslatokens
+* Or TeslaAuth for macOS, Linux or Windows https://github.com/adriankumpf/tesla_auth
+
+Copy the Refresh Token obtained in the Initial Token field. Click out of the field and the plugin will try to connect. The first action if to get a new set of Tokens using the refresh token entered. After each attempt the Initial Token field will be erased.
+
 ![settings](https://raw.githubusercontent.com/reneboer/wikiImages/master/TSC_settings.png)
 
 Most setting have to do with the polling. This because we want to let the Tesla go in to sleep status as much as possible to minimize the vampire battery loss. For all polling except the Daily poll, the car will not be polled if asleep, only when awake. 
