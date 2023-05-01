@@ -2,10 +2,10 @@ After installation you must complete the settings, most important your Tesla acc
 
 ### Settings Tab
 With V3.0 the plugin requires an initial Refresh Token rather than the Tesla email and password. There are several options to obtain the Initial Token
-* from https://tesla-info.com/tesla-token.php (tested by myself)
-* Or from App for IOs https://apps.apple.com/us/app/auth-app-for-tesla/id1552058613
-* Or Andriod App https://play.google.com/store/apps/details?id=net.leveugle.teslatokens
-* Or TeslaAuth for macOS, Linux or Windows https://github.com/adriankumpf/tesla_auth
+* Website https://tesla-info.com/tesla-token.php (tested by myself)
+* IOs App https://apps.apple.com/us/app/auth-app-for-tesla/id1552058613
+* Andriod App https://play.google.com/store/apps/details?id=net.leveugle.teslatokens
+* TeslaAuth for macOS, Linux or Windows https://github.com/adriankumpf/tesla_auth
 
 Copy the Refresh Token obtained in the Initial Token field. Click out of the field and the plugin will try to connect. The first action if to get a new set of Tokens using the refresh token entered. After each attempt the Initial Token field will be erased.
 
