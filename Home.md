@@ -1,3 +1,6 @@
+# Tesla API will stop in 2024, so will this plugin!
+Tesla is stopping the current Rest API this plugin is based on this means this plugin will stop working in the course of this year. As I no longer own a Tesla there is nothing I can do to keep this working. You can find some discussion on possible alternatives here https://github.com/alandtse/tesla/issues/743.
+
 With the Tesla-Car plugin you can control your Tesla via Vera or openLuup for smart automatons. Think of charging when electricity rate is lowest, of when your Solar Panels have their peak production. Or pre-heat your car before departure, but not limited to the each week-day, same time of Tesla it self.
 
 You can also use information from your Car as scene triggers, or for Notifications.
